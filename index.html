@@ -12,26 +12,48 @@
         /* Offset anchor scroll by navbar height so section titles aren't hidden behind it */
         html { scroll-padding-top: 64px; scroll-behavior: smooth; }
 
-        /* Portfolio filter tabs — distinct palette colors per category */
-        .filters-button-group [data-filter=".category-newsletter"] { color: hsl(15, 48%, 42%); }
+        /* Portfolio filter tabs: each tab uses its category's skill-tag color (passes WCAG AA on white) */
+        .filters-button-group [data-filter=".category-newsletter"] { color: hsl(15, 48%, 38%); }  /* Terracotta */
         .filters-button-group [data-filter=".category-newsletter"]:hover,
-        .filters-button-group li.is-active [data-filter=".category-newsletter"] { color: hsl(15, 48%, 42%); border-bottom-color: hsl(15, 48%, 42%); }
+        .filters-button-group li.is-active [data-filter=".category-newsletter"] { color: hsl(15, 48%, 38%); border-bottom-color: hsl(15, 48%, 38%); }
 
-        .filters-button-group [data-filter=".category-landing-page"] { color: hsl(208, 32%, 44%); }
+        .filters-button-group [data-filter=".category-landing-page"] { color: hsl(208, 32%, 40%); }  /* Slate blue */
         .filters-button-group [data-filter=".category-landing-page"]:hover,
-        .filters-button-group li.is-active [data-filter=".category-landing-page"] { color: hsl(208, 32%, 44%); border-bottom-color: hsl(208, 32%, 44%); }
+        .filters-button-group li.is-active [data-filter=".category-landing-page"] { color: hsl(208, 32%, 40%); border-bottom-color: hsl(208, 32%, 40%); }
 
-        .filters-button-group [data-filter=".category-featured-story"] { color: hsl(42, 45%, 42%); }
+        .filters-button-group [data-filter=".category-featured-story"] { color: hsl(42, 45%, 33%); }  /* Caramel */
         .filters-button-group [data-filter=".category-featured-story"]:hover,
-        .filters-button-group li.is-active [data-filter=".category-featured-story"] { color: hsl(42, 45%, 42%); border-bottom-color: hsl(42, 45%, 42%); }
+        .filters-button-group li.is-active [data-filter=".category-featured-story"] { color: hsl(42, 45%, 33%); border-bottom-color: hsl(42, 45%, 33%); }
 
-        .filters-button-group [data-filter=".category-course-design"] { color: hsl(320, 22%, 42%); }
+        .filters-button-group [data-filter=".category-course-design"] { color: hsl(320, 22%, 38%); }  /* Dusty plum */
         .filters-button-group [data-filter=".category-course-design"]:hover,
-        .filters-button-group li.is-active [data-filter=".category-course-design"] { color: hsl(320, 22%, 42%); border-bottom-color: hsl(320, 22%, 42%); }
+        .filters-button-group li.is-active [data-filter=".category-course-design"] { color: hsl(320, 22%, 38%); border-bottom-color: hsl(320, 22%, 38%); }
 
-        .filters-button-group [data-filter=".category-client-work"] { color: hsl(150, 26%, 38%); }
+        .filters-button-group [data-filter=".category-client-work"] { color: hsl(150, 26%, 34%); }  /* Forest/sage */
         .filters-button-group [data-filter=".category-client-work"]:hover,
-        .filters-button-group li.is-active [data-filter=".category-client-work"] { color: hsl(150, 26%, 38%); border-bottom-color: hsl(150, 26%, 38%); }
+        .filters-button-group li.is-active [data-filter=".category-client-work"] { color: hsl(150, 26%, 34%); border-bottom-color: hsl(150, 26%, 34%); }
+
+        /* Portfolio cards: category color on the title strip, captions on the warm card background.
+           Captions about 11:1 contrast (AAA); titles and links pass AA. */
+        .isotope-filter .cell .card { background-color: hsl(35, 22%, 91%) !important; }
+        .isotope-filter .cell .card-content p,
+        .isotope-filter .cell .card-content span { color: hsl(25, 18%, 18%) !important; }
+        .isotope-filter .cell .card-content a { font-weight: 600; }
+        .isotope-filter .category-newsletter .card-header { background-color: hsl(15, 48%, 38%) !important; }
+        .isotope-filter .category-newsletter .card-header-title { color: hsl(15, 20%, 95%) !important; }
+        .isotope-filter .category-newsletter .card-content a { color: hsl(15, 48%, 38%) !important; }
+        .isotope-filter .category-landing-page .card-header { background-color: hsl(208, 32%, 40%) !important; }
+        .isotope-filter .category-landing-page .card-header-title { color: hsl(208, 20%, 95%) !important; }
+        .isotope-filter .category-landing-page .card-content a { color: hsl(208, 32%, 40%) !important; }
+        .isotope-filter .category-featured-story .card-header { background-color: hsl(42, 45%, 33%) !important; }
+        .isotope-filter .category-featured-story .card-header-title { color: hsl(42, 20%, 95%) !important; }
+        .isotope-filter .category-featured-story .card-content a { color: hsl(42, 45%, 33%) !important; }
+        .isotope-filter .category-course-design .card-header { background-color: hsl(320, 22%, 38%) !important; }
+        .isotope-filter .category-course-design .card-header-title { color: hsl(320, 20%, 95%) !important; }
+        .isotope-filter .category-course-design .card-content a { color: hsl(320, 22%, 38%) !important; }
+        .isotope-filter .category-client-work .card-header { background-color: hsl(150, 26%, 34%) !important; }
+        .isotope-filter .category-client-work .card-header-title { color: hsl(150, 20%, 95%) !important; }
+        .isotope-filter .category-client-work .card-content a { color: hsl(150, 26%, 34%) !important; }
 
         /* Scrollable full-page screenshot preview (Faculty & Staff card) */
         .card-scroll-preview { height: 210px; overflow-y: auto; overflow-x: hidden; cursor: ns-resize; }
