@@ -112,6 +112,14 @@
         #what-i-do .columns > .column > .card,
         #experiences > .container > .columns:first-of-type > .column > .card { width: 100%; height: 100%; }
 
+        /* Contact cards: equal height, text in the skill-tag palette shades (pass WCAG AA on the card) */
+        #contact > .container > .columns:first-of-type > .column { display: flex; }
+        #contact > .container > .columns:first-of-type > .column > .card { width: 100%; height: 100%; }
+        #contact .card a.has-text-primary { color: hsl(15, 48%, 38%) !important; }
+        #contact .card a.has-text-warning { color: hsl(42, 45%, 33%) !important; }
+        #contact .card a.has-text-info { color: hsl(208, 32%, 40%) !important; }
+        #contact .card span.is-size-7 { color: hsl(25, 18%, 30%); margin-bottom: 0.35rem; }
+
         /* About me photo — rounded corners */
         section#about figure.image img { border-radius: 16px; }
 
@@ -1596,8 +1604,11 @@ s?node-id=94-385&t=ze76iOtvWSMGI3of-1"
                                 class="fa-solid fa-envelope"></i></div>
                         <h3 class="title is-size-5 has-text-weight-normal has-text-centered mb-3 has-text-warning">
                             Email</h3>
-                        <p class="has-text-centered mb-5"><a class="has-text-warning"
-                                                             href="mailto:user@example.com">morgynmjoubert@hotmail.com/<br>mmj122@miami.edu</a>
+                        <p class="has-text-centered mb-5">
+                            <a class="has-text-warning" href="mailto:morgynmjoubert@hotmail.com">morgynmjoubert@hotmail.com</a><br>
+                            <a class="has-text-warning" href="mailto:morgynbayen.design@gmail.com">morgynbayen.design@gmail.com</a>
+                            <span class="is-size-7 is-block">Freelance, Bayen Design</span>
+                            <a class="has-text-warning" href="mailto:mmj122@miami.edu">mmj122@miami.edu</a>
                         </p>
 
                     </div>
@@ -1612,7 +1623,7 @@ s?node-id=94-385&t=ze76iOtvWSMGI3of-1"
                         <h3 class="title is-size-5 has-text-weight-normal has-text-centered mb-3 has-text-info">
                             Phone</h3>
                         <p class="has-text-centered mb-5"><a class="has-text-info"
-                                                             href="tel:+5555555555">+1(774)
+                                                             href="tel:+17747724019">+1(774)
                             772-4019</a></p>
                     </div>
                 </div>
